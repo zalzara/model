@@ -121,7 +121,6 @@ def generate_report():
     report.append("-" * 80)
     
     for zone, pop in sorted(danger_zones.items()):
-        flow_out = flow_dict.get(zone, {}).get(next(iter(flow_dict.get(zone, {}) or [None])), 0)
         # Calculate actual flow from this zone
         total_flow_out = sum(flow_dict.get(zone, {}).values())
         
